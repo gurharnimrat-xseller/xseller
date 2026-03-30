@@ -1,0 +1,10 @@
+# Preview Labs Website (From AI Supply Clone)
+
+## Work Done
+1. Fixed original HTML parsing from rich text.
+2. Downloaded live source directly from aisupply.framer.website.
+3. Added a background MutationObserver to auto-replace all instances of 'AI Supply' with 'Previewlabs' (bypassing React Hydration).
+4. Replaced the top Navigation logo with custom typography: 'P. Preview Labs'.
+
+To run locally:
+npx serve . -l 3000
